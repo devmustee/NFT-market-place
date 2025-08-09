@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NFT Collection</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">NFT Collection</h1>
+    <div class="header-actions">
+    <button id="theme-toggle" aria-label="Toggle theme" class="theme-toggle">
+      <span class="icon" aria-hidden="true">🌞</span>
+    </button>
+      <span class="wallet-label" aria-hidden="true">Connect wallet</span>
+      <div id="ton-connect" aria-label="Connect TON wallet"></div>
+      <span id="wallet-address" class="wallet-address" aria-live="polite" hidden></span>
+      <button id="wallet-disconnect" class="wallet-disconnect" type="button" hidden>Disconnect</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="gallery" aria-label="NFT gallery">
+
+      <article class="card" tabindex="0" style="--i:0">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton1/800/600" alt="Crystal Tiger image">
+          <span class="badge">New</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Crystal Tiger</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:1">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton2/800/600" alt="Neon Samurai image">
+          <span class="badge">Rare</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Neon Samurai</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:2">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton3/800/600" alt="Orbit Fox image">
+          <span class="badge">Legendary</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Orbit Fox</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:3">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton4/800/600" alt="Azure Dragon image">
+          <span class="badge">Epic</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Azure Dragon</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:4">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton5/800/600" alt="Spectrum Panther image">
+          <span class="badge">Classic</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Spectrum Panther</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:5">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton6/800/600" alt="Quantum Owl image">
+          <span class="badge">1/1</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Quantum Owl</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:6">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton7/800/600" alt="Midnight Koi image">
+          <span class="badge">New</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Midnight Koi</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:7">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton8/800/600" alt="Solar Lynx image">
+          <span class="badge">Rare</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Solar Lynx</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:8">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton9/800/600" alt="Lunar Stag image">
+          <span class="badge">Epic</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Lunar Stag</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:9">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton10/800/600" alt="Glitch Raven image">
+          <span class="badge">Classic</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Glitch Raven</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:10">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton11/800/600" alt="Velvet Serpent image">
+          <span class="badge">Legendary</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Velvet Serpent</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:11">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton12/800/600" alt="Prism Wolf image">
+          <span class="badge">Mythic</span>
+        </div>
+        <div class="info">
+          <h2 class="title">Prism Wolf</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">Collect</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:3">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton4/800/600" alt="TON NFT #4 image">
+        </div>
+        <div class="info">
+          <h2 class="title">TON NFT #4</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">View</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:4">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton5/800/600" alt="TON NFT #5 image">
+        </div>
+        <div class="info">
+          <h2 class="title">TON NFT #5</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">View</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:5">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton6/800/600" alt="TON NFT #6 image">
+        </div>
+        <div class="info">
+          <h2 class="title">TON NFT #6</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">View</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:6">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton7/800/600" alt="TON NFT #7 image">
+        </div>
+        <div class="info">
+          <h2 class="title">TON NFT #7</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">View</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:7">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton8/800/600" alt="TON NFT #8 image">
+        </div>
+        <div class="info">
+          <h2 class="title">TON NFT #8</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">View</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:8">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton9/800/600" alt="TON NFT #9 image">
+        </div>
+        <div class="info">
+          <h2 class="title">TON NFT #9</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">View</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:9">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton10/800/600" alt="TON NFT #10 image">
+        </div>
+        <div class="info">
+          <h2 class="title">TON NFT #10</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">View</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:10">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton11/800/600" alt="TON NFT #11 image">
+        </div>
+        <div class="info">
+          <h2 class="title">TON NFT #11</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">View</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" style="--i:11">
+        <div class="media">
+          <img src="https://picsum.photos/seed/ton12/800/600" alt="TON NFT #12 image">
+        </div>
+        <div class="info">
+          <h2 class="title">TON NFT #12</h2>
+          <p class="desc">Curated artwork from the TON ecosystem.</p>
+          <div class="meta">
+            <span class="price">—</span>
+            <button class="buy">View</button>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>nft collection 2025</p>
+  </footer>
+
+  <script src="https://unpkg.com/@tonconnect/ui@latest/dist/tonconnect-ui.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
