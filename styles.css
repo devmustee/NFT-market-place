@@ -38,7 +38,58 @@
 .header-actions{display:flex;gap:.6rem;align-items:center;margin-left:auto}
 .wallet-label{font-size:.9rem;color:var(--muted)}
 .wallet-address{font-size:.86rem;color:var(--muted);padding:.2rem .5rem;background:color-mix(in srgb,var(--card) 90%, transparent);border-radius:999px}
-.wallet-disconnect{padding:.4rem .6rem;border-radius:8px;border:0;background:linear-gradient(90deg,var(--accent),color-mix(in srgb,var(--accent) 60%, transparent));color:#fff;cursor:pointer}
+.wallet-disconnect{
+  padding:.45rem .7rem;
+  border-radius:10px;
+  border:1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  background:transparent;
+  color: color-mix(in srgb, var(--accent) 85%, #ffffff);
+  cursor:pointer;
+  transition: background .15s ease, color .15s ease, border-color .15s ease;
+}
+.wallet-disconnect:hover{
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.wallet-disconnect:active{ transform: scale(.98); }
+.wallet-disconnect:focus-visible{
+  outline: 3px solid color-mix(in srgb, var(--accent) 25%, transparent);
+  outline-offset: 2px;
+}
+
+/* Wallet connected status indicator */
+.wallet-status{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:999px;color:#fff;background:color-mix(in srgb, var(--accent) 85%, #000);font-size:.85rem;box-shadow:0 6px 14px rgba(124,58,237,.28)}
+.wallet-status.pulse{animation:walletPulse 1.8s infinite ease-in-out}
+@keyframes walletPulse{0%{transform:scale(1);box-shadow:0 6px 14px rgba(124,58,237,.28)}50%{transform:scale(1.08);box-shadow:0 10px 22px rgba(124,58,237,.34)}100%{transform:scale(1);box-shadow:0 6px 14px rgba(124,58,237,.28)}}
+
+/* TonConnect primary button themed to match site */
+#ton-connect button,
+#ton-connect a[role="button"],
+#ton-connect .tc-button,
+#ton-connect .ton-connect-button{
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 60%, transparent));
+  color: #fff !important;
+  border: 0 !important;
+  border-radius: 11px !important;
+  padding: .6rem .95rem !important;
+  font-weight: 600 !important;
+  box-shadow: 0 8px 22px rgba(124,58,237,.22) !important;
+  transition: transform .15s ease, box-shadow .2s ease, filter .15s ease !important;
+}
+#ton-connect button:hover,
+#ton-connect a[role="button"]:hover,
+#ton-connect .tc-button:hover,
+#ton-connect .ton-connect-button:hover{ filter: brightness(1.03); }
+#ton-connect button:active,
+#ton-connect a[role="button"]:active,
+#ton-connect .tc-button:active,
+#ton-connect .ton-connect-button:active{ transform: scale(.97); }
+#ton-connect button:focus-visible,
+#ton-connect a[role="button"]:focus-visible,
+#ton-connect .tc-button:focus-visible,
+#ton-connect .ton-connect-button:focus-visible{
+  outline: 3px solid color-mix(in srgb, var(--accent) 25%, transparent) !important;
+  outline-offset: 2px !important;
+}
   
   .theme-toggle{
     border:0;background:transparent;padding:0.5rem;border-radius:10px;cursor:pointer;display:inline-grid;place-items:center;
@@ -97,6 +148,17 @@
     .wallet-label{display:none}
     .wallet-address{display:none}
     .wallet-disconnect{display:none}
+    .wallet-status{display:none}
+    .header-actions{gap:.5rem}
+    #ton-connect button,
+    #ton-connect a[role="button"],
+    #ton-connect .tc-button,
+    #ton-connect .ton-connect-button{
+      padding: .45rem .6rem !important;
+      border-radius: 10px !important;
+      box-shadow: 0 6px 14px rgba(124,58,237,.18) !important;
+      font-weight: 600 !important;
+    }
   }
   
   .site-footer{max-width:1100px;margin:2rem auto 0;color:var(--muted);font-size:.9rem;text-align:center}

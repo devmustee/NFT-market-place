@@ -59,6 +59,7 @@
 
           // Optional: react to connection changes
           const addressSpan = document.getElementById('wallet-address');
+          const statusDot = document.querySelector('.wallet-status');
           const disconnectBtn = document.getElementById('wallet-disconnect');
           function shortAddress(addr){
             if(!addr) return '';
@@ -75,9 +76,11 @@
                 addressSpan.textContent = shortAddress(addr);
                 addressSpan.hidden = false;
               }
+              if(statusDot){ statusDot.hidden = false; statusDot.classList.add('pulse'); }
               if(disconnectBtn){ disconnectBtn.hidden = false; }
             }else{
               if(addressSpan){ addressSpan.hidden = true; addressSpan.textContent = ''; }
+              if(statusDot){ statusDot.hidden = true; statusDot.classList.remove('pulse'); }
               if(disconnectBtn){ disconnectBtn.hidden = true; }
             }
           }
@@ -95,7 +98,13 @@
 
           // Make the adjacent label open the wallet modal for convenience
           const label = document.querySelector('.wallet-label');
-          if(label){ label.addEventListener('click', ()=> tonConnectUI.openModal()); }
+          if(label){
+            const open = ()=> tonConnectUI.openModal();
+            label.addEventListener('click', open);
+            label.addEventListener('keydown', (e)=>{
+              if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(); }
+            });
+          }
         }
       }catch(e){
         // no-op if TonConnect script is not loaded

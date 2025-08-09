@@ -13,8 +13,9 @@
     <button id="theme-toggle" aria-label="Toggle theme" class="theme-toggle">
       <span class="icon" aria-hidden="true">🌞</span>
     </button>
-      <span class="wallet-label" aria-hidden="true">Connect wallet</span>
+      <span class="wallet-label" role="button" tabindex="0">Connect wallet</span>
       <div id="ton-connect" aria-label="Connect TON wallet"></div>
+      <span class="wallet-status" aria-label="Wallet connected" title="Connected" hidden>✓</span>
       <span id="wallet-address" class="wallet-address" aria-live="polite" hidden></span>
       <button id="wallet-disconnect" class="wallet-disconnect" type="button" hidden>Disconnect</button>
     </div>
